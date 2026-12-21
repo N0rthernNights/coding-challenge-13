@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI Design Challenge</title>
+
+    <!--CSS for font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="Challenge-13.css">
+
+    <!--Script-->
+    <script type="text/javascript" src="challenge 13 script.js" defer></script>
+
+
+    <!--Icons Linked-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+
+</head>
+
+
+<body>
+    <header class="top-header">
+        <div class="company-name">
+            <h1>Cinemaster</h1>
+        </div>
+        <div class="search-with-icons">
+            <input type="text" placeholder="Search Movies / TV Shows">
+            <a href="#"><i class="fa-sharp fa-solid fa-user"></i></a>
+            <a href="#"><i class="fa-sharp fa-solid fa-envelopes-bulk"></i></a>
+            <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+        <div class="username">
+            Profile Name
+        </div>
+    </header>
+
+    <main class="left-sidebar">
+        <nav>
+            <ul>
+                <li class="accent-color">
+                    <a href="#"><i class="fa-regular fa-house"></i><span>Home</span></a>
+                </li>
+                <li class="accent-color">
+                    <a href="#"><i class="fa-brands fa-stumbleupon"></i><span>Discover</span></a>
+                </li>
+                <li class="accent-color">
+                    <a href="#"><i class="fa-solid fa-folder-open"></i><span>Library</span></a>
+                </li>
+                <li class="accent-color">
+                    <!--From 
+https://www.youtube.com/watch?v=R7b3OlEyqug-->
+                    <button onclick="toggleSubMenu(this)" class="dropdown-btn">
+                        <i class="fa-solid fa-angles-down"></i>
+                        <span>Extend</span>
+                    </button>
+                    <ul class="sub-menu">
+                        <div>
+                            <li class="accent-color"><a href="#">Playlists</a></li>
+                            <li class="accent-color"><a href="#">Downloads</a></li>
+                            <li class="accent-color"><a href="#">Liked</a></li>
+                            <li class="accent-color"><a href="#">History</a></li>
+                            <li class="accent-color"><a href="#">Podcasts</a></li>
+                        </div>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </main>
+
+    <section class="home-content">
+        <header class="welcome-banner">
+            <h2>Welcome User</h2>
+            <p>- (Premium Member)</p>
+        </header>
+
+        <section class="media-content">
+
+            <!-- REALLY IMPORTANT NOTE: once display: grid; grid-template-columns: auto is added it stacks better whereas 1fr 1fr 1fr stacks it side by side. -->
+            <img src="https://pbs.twimg.com/media/HQMvMGgXoAEfkil.jpg">
+            <button class="play-now">
+                Play Now
+            </button>
+                <div class="media-cards">
+
+                    <!--All images from https://alternativemovieposters.com/?googsrc=ai-uk  ONLY THIS HAS grid-template-columns: minmax(150px, 1fr) -->
+                    <img src="https://alternativemovieposters.com/wp-content/uploads/2026/12/KieraMaloneyTwinPeaks.jpg" alt="Twin Peaks">
+                    <img src="https://alternativemovieposters.com/wp-content/uploads/2026/12/SAW-by-Carlos-Quintero.jpg" alt="SAW">
+                    <img src="https://alternativemovieposters.com/wp-content/uploads/2026/12/Millennium-Mambo.jpg" alt="Millennium-Mambo">
+                    <img src="https://alternativemovieposters.com/wp-content/uploads/2026/12/Geraint_TheApartment.jpg" alt="Geraint_TheApartment">
+                    <img src="https://alternativemovieposters.com/wp-content/uploads/2026/12/DaveNguyen_TheBatman2.jpg" alt="TheBatman2">
+                    <img src="https://alternativemovieposters.com/wp-content/uploads/2026/11/Daria_Wildwood.jpg" alt="Wildwood">
+                    <img src="https://alternativemovieposters.com/wp-content/uploads/2026/09/Huan-Do_GHOST-IN-THE-SHELL.jpg" alt="Ghost in The Shell">
+                    <img src="https://alternativemovieposters.com/wp-content/uploads/2026/03/Azmat-Munshi_SpiderMan.jpg" alt="Spiderman">
+                    <img src="https://alternativemovieposters.com/wp-content/uploads/2026/01/Victor-Barreto_KPopDemonHunters.jpg" alt="KPop Demon Hunters">
+                    <img src="https://alternativemovieposters.com/wp-content/uploads/2024/10/Craig-Drake_LittleMermaid.jpg" alt="The Little Mermaid">
+                </div>
+        </section>
+    </section>
+
+    <!-- All code finished to fake specification -->
+     <!-- Gemini only fixed up <aside> section on validation, pproviding semantic and cleaner code, also reminding me that <ul> elements only allow <li> elements -->
+    <aside class="right-sidebar">
+        <nav>
+            <!-- Icons based on font awesome, adding classes based on context to make it easier -->
+            <div class="watch-party-section">
+                <h3 class="watch-party-heading">Watch Party / Friends</h3>
+                <ul class="watch-party-list">
+                    <li class="friend-item">
+                        <i class="fa-sharp fa-solid fa-user"></i>
+                        <span class="friend-name">Friend</span>
+                        <button class="join-btn">Join</button>
+                    </li>
+                    <li class="friend-item">
+                        <i class="fa-sharp fa-solid fa-user"></i>
+                        <span class="friend-name">Friend</span>
+                        <button class="join-btn">Join</button>
+                    </li>
+                    <li class="friend-item">
+                        <i class="fa-sharp fa-solid fa-user"></i>
+                        <span class="friend-name">Friend</span>
+                        <button class="join-btn">Join</button>
+                    </li>
+                    <li class="friend-item">
+                        <i class="fa-sharp fa-solid fa-user"></i>
+                        <span class="friend-name">Friend</span>
+                        <button class="join-btn">Join</button>
+                    </li>
+                    <li class="friend-item">
+                        <i class="fa-sharp fa-solid fa-user"></i>
+                        <span class="friend-name">Friend</span>
+                        <button class="join-btn">Join</button>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </aside>
+</body>
+
+</html>
